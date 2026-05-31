@@ -1,0 +1,47 @@
+# CLAUDE.md — Plantilla
+
+> Copia este archivo a la raíz de tu proyecto como `CLAUDE.md` y edítalo.
+> Claude Code lo leerá automáticamente en cada sesión.
+
+---
+
+# [Nombre de tu proyecto]
+
+## Descripción
+[Una o dos frases sobre qué hace este proyecto.]
+
+## Stack
+- Lenguaje: Python 3.11 / TypeScript / etc.
+- Framework: FastAPI / Next.js / etc.
+- Base de datos: PostgreSQL / etc.
+
+## Comandos principales
+
+```bash
+# Instalar dependencias
+npm install          # o: uv sync
+
+# Correr en desarrollo
+npm run dev          # o: uvicorn main:app --reload
+
+# Tests
+npm test             # o: pytest
+
+# Build
+npm run build
+```
+
+## Convenciones
+
+- Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/)
+- El código está en inglés; los comentarios pueden estar en español
+
+## Archivos importantes
+
+- `src/config.py` — configuración central
+- `.env.example` — variables de entorno necesarias
+
+## Lo que NO debes tocar
+
+- `.env` (nunca leer ni modificar)
+- `secrets/`
